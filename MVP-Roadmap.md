@@ -1,0 +1,21 @@
+Here’s where we are so far:
+- [x] Models set up
+- [x] Routes set up
+- [x] Webpack configured
+- [x] Front end routing set up
+- [x] Redux store created
+- [x] Continuous Integration set up
+- [x] Linter set up
+- [x] Model testing set up
+What’s left to do:
+- [ ] Build out front end:
+    - [ ] Home Page
+    - [ ] Challenge List Page
+    - [ ] Individual Challenge Page
+    - [ ] ~~~ STYLE ~~~
+    - [ ] Account preferences page/User submission history
+- [ ] Build out logic on back end (especially pertaining to selecting the correct userchallenge)
+- [ ] Test routes
+- [ ] Set up OAuth
+- [ ] Puzzle out storing images and loading them to the front end
+- [ ] Comparing two images
