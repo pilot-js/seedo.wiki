@@ -17,5 +17,6 @@ What’s left to do:
 - [ ] Build out logic on back end (especially pertaining to selecting the correct userchallenge)
 - [ ] Test routes
 - [ ] Set up OAuth
+- [ ] Set up sessions
 - [ ] Puzzle out storing images and loading them to the front end
 - [ ] Comparing two images
