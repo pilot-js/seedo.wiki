@@ -18,5 +18,8 @@ What’s left to do:
 - [ ] Test routes
 - [ ] Set up OAuth
 - [ ] Set up sessions
-- [ ] Puzzle out storing images and loading them to the front end
+- [ ] images
+    - [ ] storing
+    - [ ] retrieving & loading them to the front end
+    - [ ] testing
 - [ ] Comparing two images
