@@ -19,10 +19,10 @@ What’s left to do:
 - [ ] Set up OAuth
 - [ ] Set up sessions
 - [ ] images
-    - [ ] storing
-    - [ ] retrieving & loading them to the front end
+    - [x] storing
+    - [x] retrieving & loading them to the front end
     - [ ] testing
-- [ ] Comparing two images
+    - [ ] Comparing two images - Theo
 - [ ] render code in browser - Haoyu
 - [ ] improve models & routes - Grant
 - [ ] front end improvement - Kristy
