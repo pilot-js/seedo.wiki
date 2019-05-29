@@ -23,3 +23,6 @@ What’s left to do:
     - [ ] retrieving & loading them to the front end
     - [ ] testing
 - [ ] Comparing two images
+- [ ] render code in browser - Haoyu
+- [ ] improve models & routes - Grant
+- [ ] front end improvement - Kristy
