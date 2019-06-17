@@ -1,0 +1,8 @@
+- Material Design for Bootstrap
+  - https://fezvrasta.github.io/bootstrap-material-design/
+- Bootstrap
+  - https://getbootstrap.com/
+- icons
+  - https://zamarrowski.github.io/react-ionicons/
+- For Challenge Cards.  Click on card and then it would expand to show more info.
+  - https://github.com/nkbt/react-collapse
