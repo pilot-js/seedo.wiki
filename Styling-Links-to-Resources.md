@@ -4,5 +4,22 @@
   - https://getbootstrap.com/
 - icons
   - https://zamarrowski.github.io/react-ionicons/
+  - icons to use:
+    - edit: MdCreate
+    - delete: MdCloseCircle, MdClose, MdRemoveCircle, MdRemove
+    - add: MdAddCircle, MdAdd
+    - save:  IosCreate, MdCloudUpload
+    - cancel: MdCloseCircle, MdClose
+    - clear:  MdUndo
+    - LogoGithub
+    - MdSearch
+    - dropdown arrows: MdArrowDropdown, MdArrowDropup
+    - home nav: MdHome
+    - Preview: MdEye, MdImage 
+    - Update:  MdSync
+    - Run: MdRefresh
+    - Submit (Compare): MdCodeWorking ?
+ 
+    - Continue Designing:  MdColorPalette
 - For Challenge Cards.  Click on card and then it would expand to show more info.
   - https://github.com/nkbt/react-collapse
