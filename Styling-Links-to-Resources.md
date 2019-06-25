@@ -19,7 +19,7 @@
     - Update:  MdSync
     - Run: MdRefresh
     - Submit (Compare): MdCodeWorking ?
- 
+    - Solution:  MdCode
     - Continue Designing:  MdColorPalette
 - For Challenge Cards.  Click on card and then it would expand to show more info.
   - https://github.com/nkbt/react-collapse
