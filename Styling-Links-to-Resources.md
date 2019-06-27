@@ -13,6 +13,7 @@
     - clear:  MdUndo
     - LogoGithub
     - MdSearch
+    - filter:  MdVolumeMute (rotated 90 degrees)
     - dropdown arrows: MdArrowDropdown, MdArrowDropup
     - home nav: MdHome
     - Preview: MdEye, MdImage 
