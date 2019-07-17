@@ -1,3 +1,5 @@
+- styling guidelines / best practices
+  - https://clarity.design/documentation/buttons
 - Material Design for Bootstrap
   - https://fezvrasta.github.io/bootstrap-material-design/
 - Bootstrap
